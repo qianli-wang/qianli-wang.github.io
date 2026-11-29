@@ -55,7 +55,7 @@ redirect_from:
     <p class="publication-card__venue"><em>arXiv Preprint 2026</em></p>
     <div class="publication-card__actions">
       <a class="paper-link" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=zh-CN&amp;user=UQ9GevAAAAAJ&amp;citation_for_view=UQ9GevAAAAAJ:u5HHmVD_uO8C" target="_blank" rel="noopener">Paper</a>
-      <span class="show_paper_citations" data="UQ9GevAAAAAJ:u5HHmVD_uO8C"></span>
+      <span class="paper-citations">| Citations: 12</span>
     </div>
   </div>
 </article>
@@ -80,7 +80,7 @@ redirect_from:
       <p class="software-card__eyebrow">SOFTWARE COPYRIGHT &middot; OPEN SOURCE</p>
       <h2><a href="https://github.com/qianli-wang/default-app" target="_blank" rel="noopener">default-app</a></h2>
     </div>
-    <span class="software-card__stars" aria-label="70 GitHub stars">&#9733; 70</span>
+    <span class="software-card__stars" aria-label="75+ GitHub stars">&#9733; 75+</span>
   </div>
   <p>A Windows utility for setting and maintaining default applications for file extensions, with shared application-rule management.</p>
   <a class="project-link" href="https://github.com/qianli-wang/default-app" target="_blank" rel="noopener">View on GitHub <span aria-hidden="true">&nearr;</span></a>
@@ -94,8 +94,8 @@ redirect_from:
   <div class="honor-item">
     <span class="honor-item__marker" aria-hidden="true"></span>
     <div>
-      <p class="honor-item__status">NATIONAL GRAND PRIZE &middot; 2025</p>
-      <h2>NewStar CTF 2025</h2>
+      <p class="honor-item__status">NATIONAL GRAND PRIZE</p>
+      <h2>NewStar CTF</h2>
     </div>
   </div>
 </div>
