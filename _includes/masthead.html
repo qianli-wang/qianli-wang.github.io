@@ -4,13 +4,17 @@
       <nav id="site-nav" class="greedy-nav">
         <button><div class="navicon"></div></button>
         <ul class="visible-links">
-          <li class="masthead__menu-item masthead__menu-item--lg masthead__menu-home-item"><a href="#about-me">Homepage</a></li>
+          <li class="masthead__menu-item masthead__menu-item--lg masthead__menu-home-item"><a href="#about-me" target="_self">{% if page.lang == 'zh-CN' %}首页{% else %}Homepage{% endif %}</a></li>
           {% for link in site.data.navigation.main %}
-            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}">{{ link.title }}</a></li>
+            <li class="masthead__menu-item"><a href="{% if page.lang == 'zh-CN' %}{{ link.url | replace_first: '/#', '/zh.html#' }}{% else %}{{ domain }}{{ link.url }}{% endif %}" target="_self">{% if page.lang == 'zh-CN' %}{{ link.title_zh | default: link.title }}{% else %}{{ link.title }}{% endif %}</a></li>
           {% endfor %}
         </ul>
         <ul class="hidden-links hidden"></ul>
       </nav>
+      <div class="language-switch" role="group" aria-label="{% if page.lang == 'zh-CN' %}页面语言{% else %}Page language{% endif %}">
+        <a href="/" target="_self" lang="en" hreflang="en" {% unless page.lang == "zh-CN" %}aria-current="page"{% endunless %}>EN</a>
+        <a href="/zh.html" target="_self" lang="zh-CN" hreflang="zh-CN" {% if page.lang == "zh-CN" %}aria-current="page"{% endif %}>中文</a>
+      </div>
     </div>
   </div>
 </div>

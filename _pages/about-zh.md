@@ -1,0 +1,91 @@
+---
+permalink: /zh.html
+lang: zh-CN
+title: ""
+excerpt: "Qianli Wang 的个人主页，研究方向为大模型安全与智能体安全。"
+author_profile: true
+---
+
+<span class="anchor" id="about-me"></span>
+
+<div class="intro-block">
+  <p class="intro-block__lead">我是 <strong>Qianli Wang</strong>，目前在<strong>山东大学</strong>攻读计算机科学与技术博士学位，导师为 <a href="https://yue.zyueinfosec.com/" target="_blank" rel="noopener">Yue Zhang 教授</a>。</p>
+  <p class="intro-block__team"><strong>山海关安全团队成员</strong></p>
+  <p>我在<strong>澳门大学</strong>获得硕士学位。硕士期间，我很幸运能与 <a href="https://fic.um.edu.mo/people/derekfw/" target="_blank" rel="noopener">Derek F. Wong 教授</a> 一同研究大语言模型安全。</p>
+  <p>我关注<strong>大语言模型</strong>与<strong>自主智能体</strong>自身的安全，也研究它们在其他系统中应用时可能带来的风险，例如使用 AI 辅助生物设计时的生物安全风险。</p>
+  <p>我也通过 EDUSRC 等安全应急响应中心（SRC）平台开展<strong>漏洞挖掘</strong>，已发现多个<strong>严重和高危漏洞</strong>。</p>
+  <div class="research-tags" aria-label="研究兴趣与安全技能">
+    <span>大模型安全</span><span>智能体安全</span><span>漏洞挖掘</span>
+  </div>
+</div>
+
+<span class="anchor" id="publications"></span>
+
+{% include publications.html %}
+
+<span class="anchor" id="patents"></span>
+
+# 专利
+
+<article class="software-card">
+  <p class="software-card__eyebrow">发明专利申请</p>
+  <h2>1 项发明专利申请已获受理</h2>
+  <!-- Add the patent title and application number when provided. -->
+</article>
+
+<span class="anchor" id="software"></span>
+
+# 软件与著作权
+
+<article class="software-card">
+  <div class="software-card__header">
+    <div>
+      <p class="software-card__eyebrow">软件著作权 · 开源</p>
+      <h2><a href="https://github.com/qianli-wang/default-app" target="_blank" rel="noopener">default-app</a></h2>
+    </div>
+    <span class="software-card__stars" aria-label="超过或等于 75 个 GitHub 星标">&#9733; 75+</span>
+  </div>
+  <p>一款 Windows 工具，可按文件扩展名设置和维护默认应用，并统一管理共享的应用规则。</p>
+  <a class="project-link" href="https://github.com/qianli-wang/default-app" target="_blank" rel="noopener">在 GitHub 上查看 <span aria-hidden="true">&nearr;</span></a>
+</article>
+
+<span class="anchor" id="honors"></span>
+
+# 荣誉与奖项
+
+<div class="honors-list">
+  <div class="honor-item">
+    <span class="honor-item__marker" aria-hidden="true"></span>
+    <div>
+      <p class="honor-item__status">全国特等奖</p>
+      <h2>NewStar CTF</h2>
+    </div>
+  </div>
+</div>
+
+<span class="anchor" id="education"></span>
+
+# 教育经历
+
+<div class="education-list">
+  <div class="education-item">
+    <span class="education-item__marker" aria-hidden="true"></span>
+    <img class="education-item__logo" src="/images/shandong-university.png" alt="山东大学校徽" width="64" height="64" loading="lazy">
+    <div class="education-item__content">
+      <p class="education-item__status">在读</p>
+      <h2>计算机科学与技术博士研究生</h2>
+      <p>山东大学</p>
+    </div>
+  </div>
+  <div class="education-item">
+    <span class="education-item__marker" aria-hidden="true"></span>
+    <img class="education-item__logo" src="/images/university-of-macau.png" alt="澳门大学校徽" width="64" height="64" loading="lazy">
+    <div class="education-item__content">
+      <p class="education-item__status">已获学位</p>
+      <h2>硕士</h2>
+      <p>澳门大学</p>
+    </div>
+  </div>
+</div>
+
+

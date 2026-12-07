@@ -1,20 +1,26 @@
 # main links links
 main:
   - title: "About Me"
+    title_zh: "关于我"
     url: "/#about-me"
 
   - title: "Publications"
+    title_zh: "Publications"
     url: "/#publications"
 
   - title: "Patents"
+    title_zh: "专利"
     url: "/#patents"
 
   - title: "Software"
+    title_zh: "软件"
     url: "/#software"
 
   - title: "Honors"
+    title_zh: "荣誉"
     url: "/#honors"
 
   - title: "Education"
+    title_zh: "教育经历"
     url: "/#education"
 

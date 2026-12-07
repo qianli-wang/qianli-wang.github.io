@@ -370,3 +370,28 @@ h1:before, .anchor:before {
     }
 }
 
+
+.masthead__menu {
+    display: flex;
+    align-items: center;
+    gap: clamp(0.25rem, 1vw, 0.9rem);
+}
+.masthead__menu > .greedy-nav { flex: 1 1 auto; min-width: 0; }
+.language-switch {
+    flex: none;
+    display: inline-flex;
+    padding: 2px;
+    border: 1px solid #c8d9eb;
+    border-radius: 999px;
+    background: #f4f7fb;
+    a {
+        padding: 0.35em 0.65em;
+        border-radius: inherit;
+        font-size: 0.8rem;
+        font-weight: 600;
+        color: #304f75;
+        white-space: nowrap;
+    }
+    a[aria-current="page"] { color: white; background: #224b8d; }
+    a:focus-visible { outline: 2px solid #224b8d; outline-offset: 2px; }
+}
