@@ -35,6 +35,20 @@ redirect_from:
 # Publications
 
 <article class="publication-card">
+  <a class="publication-card__figure" href="/images/skillsplit-overview.pdf" target="_blank" rel="noopener" aria-label="View the SkillSplit overview figure">
+    <img src="/images/skillsplit-overview.png" alt="Overview of SkillSplit for partitioning agent skills to protect core logic" loading="lazy">
+  </a>
+  <div class="publication-card__content">
+    <h2><a href="https://arxiv.org/abs/2612.07652" target="_blank" rel="noopener">“The Secret Is in the Sauce”: Partitioning Agent Skills to Protect Core Logic</a></h2>
+    <p class="publication-card__authors"><strong>Qianli Wang</strong>, Huayong Wan, Yufei Ning, Junchao Wu, Boyang Ma, Lei Zhang, Biwei Yan, Yue Zhang</p>
+    <p class="publication-card__venue"><em>arXiv Preprint 2026</em></p>
+    <div class="publication-card__actions">
+      <a class="paper-link" href="https://arxiv.org/abs/2612.07652" target="_blank" rel="noopener">arXiv</a>
+    </div>
+  </div>
+</article>
+
+<article class="publication-card">
   <a class="publication-card__figure" href="/images/reconpotbench-overview.pdf" target="_blank" rel="noopener" aria-label="View the ReconPotBench overview figure">
     <img src="/images/reconpotbench-overview.png" alt="ReconPotBench overview: benchmark construction, multi-round Linux reconnaissance, and unified evaluation" loading="lazy">
   </a>
