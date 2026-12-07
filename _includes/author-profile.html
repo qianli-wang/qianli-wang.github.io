@@ -6,16 +6,16 @@
 
   {% if author.avatar %}
     <div class="author__avatar">
-      <img src="{{ author.avatar }}" class="author__avatar" alt="{{ author.name }}">
+      <img src="{{ author.avatar }}" class="author__avatar" alt="{{ page.profile_name | default: author.name | escape }}">
     </div>
   {% else %}
-    <div class="author__avatar author__avatar--initials" aria-label="{{ author.name }}">
+    <div class="author__avatar author__avatar--initials" aria-label="{{ page.profile_name | default: author.name | escape }}">
       <span>QW</span>
     </div>
   {% endif %}
 
   <div class="author__content">
-    <h3 class="author__name">{{ author.name }}</h3>
+    <h3 class="author__name">{{ page.profile_name | default: author.name | escape }}</h3>
     {% if author.bio %}<p class="author__bio">{% if page.lang == 'zh-CN' %}计算机科学与技术博士研究生{% else %}{{ author.bio }}{% endif %}</p>{% endif %}
   </div>
 

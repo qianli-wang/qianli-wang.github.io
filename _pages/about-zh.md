@@ -1,15 +1,16 @@
 ---
 permalink: /zh.html
 lang: zh-CN
+profile_name: "王千里"
 title: ""
-excerpt: "Qianli Wang 的个人主页，研究方向为大模型安全与智能体安全。"
+excerpt: "王千里 的个人主页，研究方向为大模型安全与智能体安全。"
 author_profile: true
 ---
 
 <span class="anchor" id="about-me"></span>
 
 <div class="intro-block">
-  <p class="intro-block__lead">我是 <strong>Qianli Wang</strong>，目前在<strong>山东大学</strong>攻读计算机科学与技术博士学位，导师为 <a href="https://yue.zyueinfosec.com/" target="_blank" rel="noopener">Yue Zhang 教授</a>。</p>
+  <p class="intro-block__lead">我是 <strong>王千里</strong>，目前在<strong>山东大学</strong>攻读计算机科学与技术博士学位，导师为 <a href="https://yue.zyueinfosec.com/" target="_blank" rel="noopener">Yue Zhang 教授</a>。</p>
   <p class="intro-block__team"><strong>山海关安全团队成员</strong></p>
   <p>我在<strong>澳门大学</strong>获得硕士学位。硕士期间，我很幸运能与 <a href="https://fic.um.edu.mo/people/derekfw/" target="_blank" rel="noopener">Derek F. Wong 教授</a> 一同研究大语言模型安全。</p>
   <p>我关注<strong>大语言模型</strong>与<strong>自主智能体</strong>自身的安全，也研究它们在其他系统中应用时可能带来的风险，例如使用 AI 辅助生物设计时的生物安全风险。</p>
