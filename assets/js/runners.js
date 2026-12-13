@@ -329,7 +329,7 @@
     portal(width-edge,y,right,deer,t);
   }
   function tick(now) {
-    elapsed += min(.05,(now-previous)/1000);
+    if (previous !== null) elapsed += max(0,min(.05,(now-previous)/1000));
     previous = now;
     screen.clearRect(0,0,width,height);
     run(false,elapsed); run(true,elapsed);
@@ -339,7 +339,7 @@
     cancelAnimationFrame(frame);
     if (document.hidden || reduced.matches) return;
     resize();
-    previous = performance.now();
+    previous = null;
     frame = requestAnimationFrame(tick);
   }
   window.addEventListener('resize',resize);
