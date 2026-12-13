@@ -1,0 +1,15 @@
+<div class="circuit-scene" aria-hidden="true">
+  <svg viewBox="0 0 900 180" preserveAspectRatio="none" fill="none">
+    <defs>
+      <path id="signal" d="M0 60H94L118 84H215 M0 110H140L166 136H255 M48 94H106L130 118H228 M0 144H78L94 160H245 M272 128H359L386 101H437L450 88 M320 66H390L404 80H425"/>
+    </defs>
+    <g id="traces" stroke="#5b99cf">
+      <use href="#signal" opacity=".35"/>
+      <use class="pulse" href="#signal" stroke="#00bcca" stroke-width="2" stroke-linecap="round" stroke-dasharray="14 218"/>
+      <circle cx="48" cy="94" r="3"/><circle cx="425" cy="80" r="2"/>
+    </g>
+    <use href="#traces" transform="translate(900 0) scale(-1 1)"/>
+  </svg>
+  <div class="stallion"></div>
+  <div class="stag"></div>
+</div>

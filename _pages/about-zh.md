@@ -18,6 +18,7 @@ author_profile: true
   <div class="research-tags" aria-label="研究兴趣与安全技能">
     <span>大模型安全</span><span>智能体安全</span><span>漏洞挖掘</span>
   </div>
+  {% include circuit-scene.html %}
 </div>
 
 <span class="anchor" id="publications"></span>
