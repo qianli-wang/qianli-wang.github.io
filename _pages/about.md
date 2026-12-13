@@ -21,11 +21,12 @@ redirect_from:
   <p class="intro-block__lead">I am <strong>Qianli Wang</strong>, currently pursuing a Ph.D. in Computer Science and Technology at <strong>Shandong University</strong>, advised by <a href="https://yue.zyueinfosec.com/" target="_blank" rel="noopener">Prof. Yue Zhang</a>.</p>
   <p class="intro-block__team"><strong>Member of Shanhaiguan Security Team <span lang="zh-CN">（山海关安全团队）</span></strong></p>
   <p>I received my master's degree from the <strong>University of Macau</strong>, where I was very fortunate to work with <a href="https://fic.um.edu.mo/people/derekfw/" target="_blank" rel="noopener">Prof. Derek F. Wong</a> on LLM security.</p>
-  <p>My research interests include the security of <strong>large language models</strong> and <strong>autonomous agents</strong>, as well as the broader security and safety risks arising from their use in other systems and applications, such as biosecurity risks in AI-assisted biological design.</p>
-  <p>I also participate in <strong>SRC vulnerability research</strong> through CNVD and other platforms, with findings including multiple <strong>critical- and high-severity vulnerabilities</strong>.</p>
+  <p>My research focuses on <strong>large language model security</strong>, <strong>agent security</strong>, and <strong>attacks and defenses for AI agents</strong>. I also study risks that arise when these technologies are deployed, such as biosecurity risks in AI-assisted biological design.</p>
+  <p>Through my <strong>SRC vulnerability research</strong> on CNVD and other platforms, I have discovered <strong>more than ten critical and high-severity vulnerabilities</strong>.</p>
   <div class="research-tags" aria-label="Research interests and security skills">
     <span>LLM Security</span>
     <span>Agent Security</span>
+    <span>Agent Attacks and Defenses</span>
     <span>Vulnerability Research</span>
   </div>
 </div>

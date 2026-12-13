@@ -487,3 +487,43 @@ h1:before, .anchor:before {
         .intro-block, .software-card, .publication-card { background: rgba(3,10,32,.61); }
     }
 }
+
+@media screen {
+    .night-sky {
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        overflow: hidden;
+    }
+    .jupiter {
+        position: absolute;
+        left: 5vw;
+        bottom: 7vh;
+        width: clamp(105px, 12vw, 195px);
+        transform: rotate(-14deg) scaleY(.94);
+        filter: drop-shadow(0 0 14px rgba(148,185,255,.24));
+    }
+    .starlight {
+        position: absolute;
+        width: 3px;
+        height: 3px;
+        border-radius: 50%;
+        background: white;
+        box-shadow: 0 0 5px 2px #aeeaff, 0 0 14px 4px #829aff;
+        opacity: 0;
+    }
+    .starlight::before, .starlight::after {
+        content: "";
+        position: absolute;
+        left: 1px;
+        top: -13px;
+        width: 1px;
+        height: 29px;
+        background: linear-gradient(transparent, #fff, transparent);
+    }
+    .starlight::after { transform: rotate(90deg) scaleY(.72); }
+    @media (max-width: 1199px), (max-height: 700px) {
+        .jupiter { left: auto; right: 5vw; bottom: 18vh; width: clamp(80px, 20vw, 130px); opacity: .76; }
+    }
+}
+@media print { .night-sky { display: none; } }

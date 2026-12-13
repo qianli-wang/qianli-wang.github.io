@@ -3,7 +3,7 @@ permalink: /zh.html
 lang: zh-CN
 profile_name: "王千里"
 title: ""
-excerpt: "王千里 的个人主页，研究方向为大模型安全与智能体安全。"
+excerpt: "王千里 的个人主页，研究聚焦于大语言模型安全、智能体安全与智能体攻防。"
 author_profile: true
 ---
 
@@ -13,10 +13,10 @@ author_profile: true
   <p class="intro-block__lead">我是 <strong>王千里</strong>，目前在<strong>山东大学</strong>攻读计算机科学与技术博士学位，导师为 <a href="https://yue.zyueinfosec.com/" target="_blank" rel="noopener">Yue Zhang 教授</a>。</p>
   <p class="intro-block__team"><strong>山海关安全团队成员</strong></p>
   <p>我在<strong>澳门大学</strong>获得硕士学位。硕士期间，我很幸运能与 <a href="https://fic.um.edu.mo/people/derekfw/" target="_blank" rel="noopener">Derek F. Wong 教授</a> 一同研究大语言模型安全。</p>
-  <p>我关注<strong>大语言模型</strong>与<strong>自主智能体</strong>自身的安全，也研究它们在其他系统中应用时可能带来的风险，例如使用 AI 辅助生物设计时的生物安全风险。</p>
-  <p>我也通过 CNVD 等平台开展<strong>漏洞挖掘</strong>，已发现多个<strong>严重和高危漏洞</strong>。</p>
+  <p>我的研究聚焦于<strong>大语言模型安全</strong>、<strong>智能体安全</strong>与<strong>智能体攻防</strong>。我也研究这些技术在实际应用中可能引发的安全风险，例如 AI 辅助生物设计中的生物安全风险。</p>
+  <p>我通过 CNVD 等平台开展<strong>漏洞挖掘</strong>，已发现<strong>十多个严重和高危漏洞</strong>。</p>
   <div class="research-tags" aria-label="研究兴趣与安全技能">
-    <span>大模型安全</span><span>智能体安全</span><span>漏洞挖掘</span>
+    <span>大模型安全</span><span>智能体安全</span><span>智能体攻防</span><span>漏洞挖掘</span>
   </div>
 </div>
 
