@@ -495,13 +495,38 @@ h1:before, .anchor:before {
         pointer-events: none;
         overflow: hidden;
     }
-    .jupiter {
+    .jupiter-orbit {
         position: absolute;
-        left: 5vw;
+        left: 6vw;
         bottom: 7vh;
         width: clamp(105px, 12vw, 195px);
         transform: rotate(-14deg) scaleY(.94);
         filter: drop-shadow(0 0 14px rgba(148,185,255,.24));
+    }
+    .jupiter {
+        display: block;
+        width: 188.889%;
+        max-width: none;
+        margin-left: -44.444%;
+    }
+    .meteor {
+        position: absolute;
+        left: 0;
+        top: 0;
+        height: 2px;
+        transform-origin: left center;
+        background: linear-gradient(90deg, white, #8edefc 12%, rgba(115,143,255,.48) 46%, transparent);
+        filter: drop-shadow(0 0 4px #53baff);
+    }
+    .meteor::before {
+        content: "";
+        position: absolute;
+        width: 7px;
+        height: 5px;
+        top: -1.5px;
+        border-radius: 50%;
+        background: #fff;
+        box-shadow: 0 0 7px 2px #ccfaff, 0 0 18px 4px #679aff;
     }
     .starlight {
         position: absolute;
@@ -523,7 +548,7 @@ h1:before, .anchor:before {
     }
     .starlight::after { transform: rotate(90deg) scaleY(.72); }
     @media (max-width: 1199px), (max-height: 700px) {
-        .jupiter { left: auto; right: 5vw; bottom: 18vh; width: clamp(80px, 20vw, 130px); opacity: .76; }
+        .jupiter-orbit { left: auto; right: clamp(38px, 10vw, 72px); bottom: 18vh; width: clamp(80px, 20vw, 130px); opacity: .82; }
     }
 }
 @media print { .night-sky { display: none; } }

@@ -6,10 +6,15 @@
   const globe = document.createElement('canvas');
   globe.className = 'jupiter';
   const size = 288;
-  globe.width = globe.height = size;
+  const margin = 128;
+  globe.width = size + 2 * margin;
+  globe.height = size;
   const ctx = globe.getContext('2d');
   if (!ctx) return;
-  sky.append(globe);
+  const orbit = document.createElement('div');
+  orbit.className = 'jupiter-orbit';
+  orbit.append(globe);
+  sky.append(orbit);
   document.body.append(sky);
 
   // Cache the visible hemisphere's longitude, latitude and fixed sunlight.
@@ -55,10 +60,66 @@
       image.data[4*i+1] = pixels[p+1] * k + 6;
       image.data[4*i+2] = pixels[p+2] * k + 16;
     }
-    ctx.putImageData(image, 0, 0);
+    ctx.clearRect(0, 0, globe.width, globe.height);
+    ctx.putImageData(image, margin, 0);
+    ring(true);
+    ring(false);
+  }
+
+  // Draw the far half behind the opaque planet. Dust on inner orbits
+  // travels faster than the highlights along the outer rim.
+  function ring(far) {
+    const tau = Math.PI * 2;
+    ctx.save();
+    ctx.translate(globe.width / 2, size / 2);
+    if (far) ctx.globalCompositeOperation = 'destination-over';
+    const start = far ? Math.PI : 0;
+    for (const [r, width, color] of [
+      [214, 10, '#ffca8640'], [201, 2, '#fff4d4aa'],
+      [225, 4, '#ffd19488'], [240, 1.8, '#ffe9bbaa'], [252, 1, '#b2d6ff99']
+    ]) {
+      ctx.beginPath();
+      ctx.ellipse(0, 0, r, r * .265, 0, start, start + Math.PI);
+      ctx.strokeStyle = color;
+      ctx.lineWidth = width;
+      ctx.stroke();
+    }
+    for (let i = 0; i < 220; i++) {
+      const r = 195 + (i * 37 % 57);
+      const a = i * 2.4 + seconds * tau / (10 * Math.pow(r / 220, 1.5));
+      if ((Math.sin(a) < 0) !== far) continue;
+      const bright = i % 29 === 0;
+      ctx.beginPath();
+      ctx.ellipse(0, 0, r, r * .265, 0, a, a + (bright ? .16 : .018));
+      ctx.lineWidth = bright ? 3 : 1.6;
+      ctx.strokeStyle = bright ? '#fffbe5' : '#ffe2aead';
+      ctx.stroke();
+    }
+    ctx.restore();
   }
 
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  let nextMeteor = .7;
+  function meteor() {
+    const streak = document.createElement('i');
+    streak.className = 'meteor';
+    const w = sky.clientWidth, h = sky.clientHeight;
+    const startY = h * (.02 + Math.random() * .32);
+    const endY = h * (.68 + Math.random() * .32);
+    const angle = -Math.atan2(endY - startY, w);
+    const tail = Math.min(360, Math.hypot(w, h) * .22);
+    streak.style.width = tail + 'px';
+    sky.append(streak);
+    // The luminous head leads the trail completely off the opposite edge.
+    const position = x => 'translate3d(' + x + 'px,' +
+      (startY + (x - w) * Math.tan(angle)) + 'px,0) rotate(' + angle + 'rad)';
+    const animation = streak.animate([
+      { transform: position(w + 10) },
+      { transform: position(-tail - 10) }
+    ], { duration: 1700 + Math.random() * 650, easing: 'linear' });
+    animation.onfinish = () => streak.remove();
+    nextMeteor = seconds + 3.5 + Math.random() * 2.5;
+  }
   let nextStar = .5;
   function twinkle() {
     const star = document.createElement('i');
@@ -81,12 +142,13 @@
       last = now;
       render();
       if (seconds >= nextStar) twinkle();
+      if (seconds >= nextMeteor) meteor();
     }
     frame = requestAnimationFrame(tick);
   }
   function sync() {
     cancelAnimationFrame(frame);
-    sky.querySelectorAll('.starlight').forEach(star => star.remove());
+    sky.querySelectorAll('.starlight, .meteor').forEach(star => star.remove());
     last = null;
     if (!document.hidden && !reduced.matches) frame = requestAnimationFrame(tick);
   }
