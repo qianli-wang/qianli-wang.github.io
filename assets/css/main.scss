@@ -401,10 +401,16 @@ h1:before, .anchor:before {
     inset: 0;
     width: 100%;
     height: 100%;
-    z-index: 8;
+    z-index: 0;
     pointer-events: none;
-    mix-blend-mode: multiply;
 }
 @media print, (prefers-reduced-motion: reduce) {
     .runner-layer { display: none; }
 }
+
+/* Keep moving silhouettes underneath text, links and figures. */
+#main { position: relative; z-index: 1; }
+.intro-block {
+    background: linear-gradient(135deg, rgba(242,248,255,.55), rgba(227,239,252,.57));
+}
+.publication-card, .software-card { background: rgba(255,255,255,.52); }
