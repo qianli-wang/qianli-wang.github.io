@@ -414,3 +414,76 @@ h1:before, .anchor:before {
     background: linear-gradient(135deg, rgba(242,248,255,.55), rgba(227,239,252,.57));
 }
 .publication-card, .software-card { background: rgba(255,255,255,.52); }
+
+/* Keep the Milky Way stationary, even on mobile browsers. */
+@media screen {
+    html, body { background: #030717; color: #dae6ff; }
+    body::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        background: linear-gradient(115deg, rgba(2,6,24,.32), rgba(5,10,34,.46)),
+                    url("/images/galaxy.webp") center center / cover no-repeat;
+    }
+    .runner-layer { mix-blend-mode: screen; }
+    #main { text-shadow: 0 1px 3px #010721, 0 0 4px #010721, 0 0 9px #010721; }
+    #main h1, #main h2, #main h3, #main strong, .intro-block__lead { color: #f3f8ff; }
+    #main h1 { border-color: #41517d; }
+    #main a, #main a:visited, .paper-link { color: #85eaff !important; }
+    #main a:hover, #main a:focus-visible { color: #fff !important; }
+    #main .publication-card__content h2 a, #main .software-card h2 a { color: #c2dbff !important; }
+    .masthead {
+        background: rgba(3,9,30,.91);
+        backdrop-filter: blur(14px);
+        border-bottom: 1px solid #35466d;
+    }
+    .greedy-nav { background: transparent; }
+    .greedy-nav a, .language-switch a { color: #cfdbfa; }
+    .greedy-nav a:hover, .greedy-nav a[aria-current="location"] { color: #80edff; }
+    .greedy-nav .visible-links a:before,
+    .greedy-nav .visible-links a[aria-current="location"]:before { background: #59ddff; }
+    .greedy-nav button, .greedy-nav .hidden-links a:hover,
+    .greedy-nav .hidden-links a[aria-current="location"] { background: #193964; }
+    .greedy-nav .hidden-links, .language-switch, .author__urls {
+        background: #0d1835;
+        border-color: #425786;
+    }
+    .language-switch a[aria-current="page"] { background: #27539d; }
+    .author__avatar img { border: 2px solid #82dfff; box-shadow: 0 0 25px #207ada66; }
+    .sidebar .author__urls { border-color: #40527d; }
+    #main .author__urls .svg-inline--fa, #main .author__urls i { color: #88dcff; }
+    .intro-block, .software-card, .publication-card {
+        background: rgba(4,11,36,.55);
+        border: 1px solid rgba(126,175,255,.34);
+        border-radius: 14px;
+        box-shadow: 0 14px 38px rgba(0,0,20,.18);
+    }
+    .intro-block { border-left: 3px solid #68dffa; }
+    .publication-card { padding: clamp(1rem,2vw,1.65rem); }
+    .publication-card__figure { border-radius: 6px; overflow: hidden; }
+    .research-tags span, #main .project-link {
+        background: #0b2749;
+        color: #97eeff;
+        border: 1px solid #38749c;
+    }
+    .software-card__stars { color: #ffe59e; background: #372744; border-color: #90755b; }
+    .publication-card__authors, .publication-card__venue,
+    .honor-item p:last-child, .education-item p:last-child { color: #cfddff; }
+    .software-card__eyebrow, .honor-item__status,
+    .education-item__status, .education-item__content .education-item__status { color: #8ee9ff; }
+    .honors-list, .education-list { border-color: #5882bb; }
+    .education-item__logo { background: white; border-radius: 50%; padding: 3px; }
+    .honor-item__marker, .education-item__marker {
+        background: #68eeff;
+        border-color: #11274e;
+        box-shadow: 0 0 9px #1acfff;
+    }
+    @media (min-width: 1200px) {
+        .sidebar .author__urls { background: transparent; }
+    }
+    @media (max-width: 600px) {
+        .intro-block, .software-card { padding: 1.1rem; }
+        .intro-block, .software-card, .publication-card { background: rgba(3,10,32,.61); }
+    }
+}
