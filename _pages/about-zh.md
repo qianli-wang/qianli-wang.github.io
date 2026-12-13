@@ -14,7 +14,7 @@ author_profile: true
   <p class="intro-block__team"><strong>山海关安全团队成员</strong></p>
   <p>我在<strong>澳门大学</strong>获得硕士学位。硕士期间，我很幸运能与 <a href="https://fic.um.edu.mo/people/derekfw/" target="_blank" rel="noopener">Derek F. Wong 教授</a> 一同研究大语言模型安全。</p>
   <p>我的研究聚焦于<strong>大语言模型安全</strong>、<strong>智能体安全</strong>与<strong>智能体攻防</strong>。我也研究这些技术在实际应用中可能引发的安全风险，例如 AI 辅助生物设计中的生物安全风险。</p>
-  <p>我通过 CNVD 等平台开展<strong>漏洞挖掘</strong>，已发现<strong>十多个严重和高危漏洞</strong>。</p>
+  <p>我向 CNVD 等平台提交的漏洞中，已有 10 多个<strong>严重和高危漏洞</strong>通过审核。</p>
   <div class="research-tags" aria-label="研究兴趣与安全技能">
     <span>大模型安全</span><span>智能体安全</span><span>智能体攻防</span><span>漏洞挖掘</span>
   </div>
