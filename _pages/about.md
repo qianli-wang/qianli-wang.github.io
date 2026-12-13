@@ -28,7 +28,6 @@ redirect_from:
     <span>Agent Security</span>
     <span>Vulnerability Research</span>
   </div>
-  {% include circuit-scene.html %}
 </div>
 
 <span class="anchor" id="publications"></span>
