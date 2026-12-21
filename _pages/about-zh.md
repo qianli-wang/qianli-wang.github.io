@@ -10,7 +10,7 @@ author_profile: true
 <span class="anchor" id="about-me"></span>
 
 <div class="intro-block">
-  <p class="intro-block__lead">我是<strong>王千里</strong>，<strong>山东大学</strong>博士研究生，导师是 <a href="https://yue.zyueinfosec.com/" target="_blank" rel="noopener">Yue Zhang 教授</a>。</p>
+  <p class="intro-block__lead">我是<strong>王千里</strong>，<strong>山东大学</strong>博士生，导师是 <a href="https://yue.zyueinfosec.com/" target="_blank" rel="noopener">Yue Zhang 教授</a>。</p>
   <p class="intro-block__team"><strong>山海关安全团队成员</strong></p>
   <p>我在<strong>澳门大学</strong>获得硕士学位。硕士期间，我很幸运能与 <a href="https://fic.um.edu.mo/people/derekfw/" target="_blank" rel="noopener">Derek F. Wong 教授</a> 一同研究大语言模型安全。</p>
   <p>我的研究聚焦于<strong>大语言模型安全</strong>、<strong>智能体安全</strong>与<strong>智能体攻防</strong>。我也研究这些技术在实际应用中可能引发的安全风险，例如 AI 辅助生物设计中的生物安全风险。</p>
@@ -74,7 +74,7 @@ author_profile: true
     <img class="education-item__logo" src="/images/shandong-university.png" alt="山东大学校徽" width="64" height="64" loading="lazy">
     <div class="education-item__content">
       <p class="education-item__status">在读</p>
-      <h2>计算机科学与技术博士研究生</h2>
+      <h2>计算机科学与技术博士生</h2>
       <p>山东大学</p>
     </div>
   </div>
