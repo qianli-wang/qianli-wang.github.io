@@ -74,7 +74,7 @@ author_profile: true
     <img class="education-item__logo" src="/images/shandong-university.png" alt="山东大学校徽" width="64" height="64" loading="lazy">
     <div class="education-item__content">
       <p class="education-item__status">在读</p>
-      <h2>计算机科学与技术博士生</h2>
+      <h2>博士生</h2>
       <p>山东大学</p>
     </div>
   </div>

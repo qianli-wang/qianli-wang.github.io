@@ -85,7 +85,7 @@ redirect_from:
     <img class="education-item__logo" src="/images/shandong-university.png" alt="Shandong University emblem" width="64" height="64" loading="lazy">
     <div class="education-item__content">
       <p class="education-item__status">CURRENT</p>
-      <h2>Ph.D. in Computer Science and Technology</h2>
+      <h2>PhD</h2>
       <p>Shandong University</p>
     </div>
   </div>
