@@ -18,7 +18,7 @@ redirect_from:
 <span class="anchor" id="about-me"></span>
 
 <div class="intro-block">
-  <p class="intro-block__lead">I am <strong>Qianli Wang</strong>, currently pursuing a Ph.D. in Computer Science and Technology at <strong>Shandong University</strong>, advised by <a href="https://yue.zyueinfosec.com/" target="_blank" rel="noopener">Prof. Yue Zhang</a>.</p>
+  <p class="intro-block__lead">I am <strong>Qianli Wang</strong>, a Ph.D. student at <strong>Shandong University</strong>, advised by <a href="https://yue.zyueinfosec.com/" target="_blank" rel="noopener">Prof. Yue Zhang</a>.</p>
   <p class="intro-block__team"><strong>Member of Shanhaiguan Security Team <span lang="zh-CN">（山海关安全团队）</span></strong></p>
   <p>I received my master's degree from the <strong>University of Macau</strong>, where I was very fortunate to work with <a href="https://fic.um.edu.mo/people/derekfw/" target="_blank" rel="noopener">Prof. Derek F. Wong</a> on LLM security.</p>
   <p>My research focuses on <strong>large language model security</strong>, <strong>agent security</strong>, and <strong>attacks and defenses for AI agents</strong>. I also study risks that arise when these technologies are deployed, such as biosecurity risks in AI-assisted biological design.</p>
