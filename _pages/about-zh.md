@@ -62,6 +62,13 @@ author_profile: true
       <h2>NewStar CTF</h2>
     </div>
   </div>
+  <div class="honor-item">
+    <span class="honor-item__marker" aria-hidden="true"></span>
+    <div>
+      <p class="honor-item__status">赛道初赛全国第十</p>
+      <h2>DataCon</h2>
+    </div>
+  </div>
 </div>
 
 <span class="anchor" id="education"></span>
