@@ -76,8 +76,8 @@ redirect_from:
   <div class="honor-item">
     <span class="honor-item__marker" aria-hidden="true"></span>
     <div>
-      <p class="honor-item__status">10TH NATIONWIDE IN THE PRELIMINARY ROUND</p>
-      <h2>DataCon GEO Track</h2>
+      <p class="honor-item__status">GEO TRACK PRELIMS · 10TH NATIONWIDE</p>
+      <h2>DataCon</h2>
     </div>
   </div>
 </div>

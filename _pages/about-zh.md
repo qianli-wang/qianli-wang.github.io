@@ -65,8 +65,8 @@ author_profile: true
   <div class="honor-item">
     <span class="honor-item__marker" aria-hidden="true"></span>
     <div>
-      <p class="honor-item__status">初赛全国第十</p>
-      <h2>DataCon GEO 赛道</h2>
+      <p class="honor-item__status">GEO 赛道初赛 · 全国第十</p>
+      <h2>DataCon</h2>
     </div>
   </div>
 </div>
