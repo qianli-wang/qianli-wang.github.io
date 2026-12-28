@@ -82,6 +82,8 @@ redirect_from:
   </div>
 </div>
 
+{% include certifications.html %}
+
 <span class="anchor" id="education"></span>
 
 # Education

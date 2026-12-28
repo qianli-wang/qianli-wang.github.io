@@ -20,6 +20,10 @@ main:
     title_zh: "荣誉"
     url: "/#honors"
 
+  - title: "Certifications"
+    title_zh: "证书"
+    url: "/#certifications"
+
   - title: "Education"
     title_zh: "教育经历"
     url: "/#education"

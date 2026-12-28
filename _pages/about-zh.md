@@ -71,6 +71,8 @@ author_profile: true
   </div>
 </div>
 
+{% include certifications.html %}
+
 <span class="anchor" id="education"></span>
 
 # 教育经历
