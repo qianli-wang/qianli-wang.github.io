@@ -45,7 +45,7 @@ author_profile: true
       <h2><a href="https://github.com/qianli-wang/Cosmogenesis" target="_blank" rel="noopener">Cosmogenesis</a></h2>
     </div>
   </div>
-  <p>Cosmogenesis 记录每项结论所依据的证据。当证据发生变化时，它会重新审查受影响的结论，并复用仍然有效的工作成果。</p>
+  <p>一切始于一个 <strong>Loop</strong>。在局部规则的作用下，新的 Loop 涌现并自组织成<strong>智能体集群（Swarm）</strong>，随环境变化而演化。</p>
   <a class="project-link" href="https://github.com/qianli-wang/Cosmogenesis" target="_blank" rel="noopener">在 GitHub 上查看 <span aria-hidden="true">&nearr;</span></a>
 </article>
 

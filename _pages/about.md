@@ -56,7 +56,7 @@ redirect_from:
       <h2><a href="https://github.com/qianli-wang/Cosmogenesis" target="_blank" rel="noopener">Cosmogenesis</a></h2>
     </div>
   </div>
-  <p>Cosmogenesis tracks which evidence supports each conclusion. When the evidence changes, it revisits affected conclusions and reuses work that remains valid.</p>
+  <p>It starts with one <strong>Loop</strong>. Guided by local rules, new Loops emerge and self-organize into <strong>swarms</strong> that evolve as their environment changes.</p>
   <a class="project-link" href="https://github.com/qianli-wang/Cosmogenesis" target="_blank" rel="noopener">View on GitHub <span aria-hidden="true">&nearr;</span></a>
 </article>
 
