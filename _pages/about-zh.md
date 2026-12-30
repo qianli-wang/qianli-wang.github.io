@@ -41,6 +41,17 @@ author_profile: true
 <article class="software-card">
   <div class="software-card__header">
     <div>
+      <p class="software-card__eyebrow">智能体运行框架</p>
+      <h2><a href="https://github.com/qianli-wang/Cosmogenesis" target="_blank" rel="noopener">Cosmogenesis</a></h2>
+    </div>
+  </div>
+  <p>Cosmogenesis 记录每项结论所依据的证据。当证据发生变化时，它会重新审查受影响的结论，并复用仍然有效的工作成果。</p>
+  <a class="project-link" href="https://github.com/qianli-wang/Cosmogenesis" target="_blank" rel="noopener">在 GitHub 上查看 <span aria-hidden="true">&nearr;</span></a>
+</article>
+
+<article class="software-card">
+  <div class="software-card__header">
+    <div>
       <p class="software-card__eyebrow">软件著作权 · 开源</p>
       <h2><a href="https://github.com/qianli-wang/default-app" target="_blank" rel="noopener">default-app</a></h2>
     </div>

@@ -52,6 +52,17 @@ redirect_from:
 <article class="software-card">
   <div class="software-card__header">
     <div>
+      <p class="software-card__eyebrow">AGENT HARNESS</p>
+      <h2><a href="https://github.com/qianli-wang/Cosmogenesis" target="_blank" rel="noopener">Cosmogenesis</a></h2>
+    </div>
+  </div>
+  <p>Cosmogenesis tracks which evidence supports each conclusion. When the evidence changes, it revisits affected conclusions and reuses work that remains valid.</p>
+  <a class="project-link" href="https://github.com/qianli-wang/Cosmogenesis" target="_blank" rel="noopener">View on GitHub <span aria-hidden="true">&nearr;</span></a>
+</article>
+
+<article class="software-card">
+  <div class="software-card__header">
+    <div>
       <p class="software-card__eyebrow">SOFTWARE COPYRIGHT &middot; OPEN SOURCE</p>
       <h2><a href="https://github.com/qianli-wang/default-app" target="_blank" rel="noopener">default-app</a></h2>
     </div>
