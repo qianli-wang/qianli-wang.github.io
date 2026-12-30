@@ -45,7 +45,7 @@ author_profile: true
       <h2><a href="https://github.com/qianli-wang/Cosmogenesis" target="_blank" rel="noopener">Cosmogenesis</a></h2>
     </div>
   </div>
-  <p>一切始于一个 <strong>Loop</strong>。在局部规则的作用下，新的 Loop 涌现并自组织成<strong>智能体集群（Swarm）</strong>，随环境变化而演化。</p>
+  <p><strong>单个 Loop</strong>、<strong>智能体集群（Swarm）</strong>和<strong>持续运行的智能体</strong>，都是同一底层系统的不同状态。随着环境变化，智能体在局部规则的引导下自组织，在个体探索与群体智能之间自由切换。</p>
   <a class="project-link" href="https://github.com/qianli-wang/Cosmogenesis" target="_blank" rel="noopener">在 GitHub 上查看 <span aria-hidden="true">&nearr;</span></a>
 </article>
 

@@ -56,7 +56,7 @@ redirect_from:
       <h2><a href="https://github.com/qianli-wang/Cosmogenesis" target="_blank" rel="noopener">Cosmogenesis</a></h2>
     </div>
   </div>
-  <p>It starts with one <strong>Loop</strong>. Guided by local rules, new Loops emerge and self-organize into <strong>swarms</strong> that evolve as their environment changes.</p>
+  <p>A <strong>single Loop</strong>, a <strong>swarm</strong>, and an <strong>always-on agent</strong> are simply different states of the same underlying system. Guided by local rules, agents self-organize as their environment changes, freely transitioning between individual exploration and collective intelligence.</p>
   <a class="project-link" href="https://github.com/qianli-wang/Cosmogenesis" target="_blank" rel="noopener">View on GitHub <span aria-hidden="true">&nearr;</span></a>
 </article>
 
